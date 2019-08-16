@@ -4,8 +4,8 @@
 O MAUI-PT suporta execução por linhas de comando. Atualmente, ao iniciar o programa sem argumentos, é executado por padrão um exemplo usando documentos de teste em português. Os comandos aceitos são os seguintes:<br/>
 
 `train`: Treina um modelo de indexação automática usando um diretório de arquivos em .txt. Pode ser adicionado um vocabulário controlado ou uma lista de [palavras vazias](https://pt.wikipedia.org/wiki/Palavra_vazia).<br/>
-`test`:<br/>
-`run`:<br/>
+`test`: Executa o programa em um diretório contendo arquivos .txt e palavras-chave em arquivos .key para avaliar a qualidade do modelo de indexação.<br/>
+`run`: Executa o programa em um diretório, arquivo de texto ou String. <br/>
 
 ### Parâmetros
 `-l`: **Documentos**: Especifica o caminho do diretório contendo os documentos a serem acessados.<br/>
