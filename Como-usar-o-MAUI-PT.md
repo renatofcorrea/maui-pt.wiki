@@ -1,14 +1,37 @@
 ## Instalação
 (nada aqui ainda)
 ## Comandos
-O MAUI-PT suporta execução por linhas de comando. Atualmente, ao iniciar o programa sem argumentos, é executado por padrão um exemplo usando documentos de teste em português. Os comandos aceitos são os seguintes:
+O MAUI-PT suporta execução por linhas de comando. Atualmente, ao iniciar o programa sem argumentos, é executado por padrão um exemplo usando documentos de teste em português. Os comandos aceitos são os seguintes:<br/>
 
-
-`train`: Treina um modelo de indexação usando um diretório de arquivos em .txt. Pode ser adicionado um vocabulário controlado ou uma lista de palavras vazias.
-
-`test`: 
-
-`run`:
+`train`: Treina um modelo de indexação automática usando um diretório de arquivos em .txt. Pode ser adicionado um vocabulário controlado ou uma lista de [palavras vazias](https://pt.wikipedia.org/wiki/Palavra_vazia).<br/>
+`test`:<br/>
+`run`:<br/>
 
 ### Parâmetros
-`<-l> Diretório de Documentos:` Especifica o caminho do diretório contendo os documentos a serem analisados.
+`-l`: **Documentos**: Especifica o caminho do diretório contendo os documentos a serem acessados.<br/>
+
+`-m`: **Modelo**: Especifica o caminho para o arquivo do modelo de indexação.<br/>
+
+`-v`: **Vocabulário**: Especifica o caminho para o arquivo do vocabulário controlado.<br/>
+
+`-f`: **Formato do Vocabulário**: Especifica o formato do arquivo do vocabulário (.txt ou .skos).<br/>
+
+`-i`: **Idioma**: Especifica o idioma do documento (en, es, de, fr ou pt).<br/>
+
+`-e`: **Codificação**: Especifica a codificação de caracteres.<br/>
+
+`-n`: **Número de Frases**: Especifica o número de frases na saída do programa (padrão: 5).<br/>
+
+`-t`: **Stemmer**: Especifica o nome da classe implementando o stemmer desejado (padrão: SremovalStemmer).<br/>
+
+`-s`: **Stopwords**: Especifica o nome da classe implementando as palavras vazias (padrão: StopwordsEnglish).<br/>
+
+`-z`: **Usar Serialização**: Se esta opção for usada, o vocabulário é serializado para agilizar a utilização.<br/>
+
+`-g`: Cria dicionários globais do conjunto de teste.<br/>
+
+`-a`:<br/>
+
+`-c`:<br/>
+
+**OBS:** No MAUI-PT, ao receber o idioma = pt, são definidos por padrão o stemmer como PortugueseStemmer e a stopwords como StopwordsPortuguese, ignorando outras classes recebidas.
