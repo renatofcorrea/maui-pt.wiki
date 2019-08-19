@@ -1,10 +1,9 @@
 ## 1 - Instalação
 Para instalar o MAUI-PT, clique no botão verde "Clone or Download" na página inicial e em "Download ZIP". Extraia o arquivo no diretório de sua escolha.
+<br/>
 ## 2 - Execução
-### 2.1 - Iniciar sem argumentos
-O MAUI-PT é utilizado por linhas de comando. Para iniciar o programa, digite o comando a seguir: <br/>
-
-`java -jar <...\maui-pt\target\maui.jar>`
-
-OBS: Após "-jar" insira o caminho completo do arquivo .jar a ser executado.
-Por padrão, ao inicializar sem argumentos, é feito uma execução de 
+O MAUI-PT é executado por linhas de comando. A pasta ".../maui-pt/data" contém arquivos .bat de exemplo para a execução do programa.
+#### 2.1 - Exemplo 1
+O arquivo "run_no_args.bat" contém o seguinte comando: <br/>
+`java -Dfile.encoding=UTF-8 -jar C:\Users\PC1\git\maui-pt\target\maui.jar`<br/>
+Ele executa o programa sem argumentos, que por padrão mostra uma tela com opções de exemplo: <br/>
