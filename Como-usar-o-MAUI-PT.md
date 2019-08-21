@@ -1,7 +1,6 @@
 ## 1 - Instalação
-Para instalar o MAUI-PT, clique no botão verde "Clone or Download" na página inicial e em "Download ZIP". Extraia o arquivo no diretório de sua escolha.
-<br/>
-
+Para instalar o MAUI-PT, clique no botão verde "Clone or Download" na página inicial e em "Download ZIP". Extraia o arquivo no diretório de sua escolha.<br/>
+Usuários do Eclipse: Para gerar um .jar com o Maven, clique com o botão direito no projeto, Run As → Maven Install. Certifique-se que possui o JDK instalado e selecionado pelo Eclipse em Window → Preferences → Installed JREs.
 
 ## 2 - Execução
 O MAUI-PT é executado por linhas de comando. A pasta ".../maui-pt/data" contém arquivos .bat de exemplo para a execução do programa.
@@ -35,6 +34,6 @@ Com o modelo construído, podemos testá-lo usando o arquivo "test.bat", que con
 Este comando testa o extrator de tópicos em um diretório contendo arquivos .txt e .key, que extrai palavras-chave e as compara com as manualmente escolhidas do documento, medindo sua precisão e média de acerto. <br/>
 
 ### 2.4 - Comando run
-Por fim, o arquivo "run.bat", que contém o comando a seguir: <br/><br/>
+Para executar o extrator de tópicos, abra o arquivo "run.bat", que contém o comando a seguir: <br/><br/>
 `java -Dfile.encoding=UTF-8 -jar C:\Users\PC1\git\maui-pt\target\maui.jar run -l docs\test_custom\PLN.txt -m models\testmodel -v vocabulary\TBCI-SKOS_pt.rdf.gz -f skos -i pt` <br/><br/>
-executa o programa em um arquivo de texto e extrai suas palavras-chave, mostrando a probabilidade de acerto. É importante lembrar que não deve ser executado no mesmo diretório de treinamento do modelo, pois o mesmo foi usado como base.
+executa o programa em um arquivo de texto e extrai suas palavras-chave, mostrando a probabilidade de acerto. É importante lembrar que não deve ser executado no diretório de treinamento do modelo, pois o mesmo foi usado como base.
