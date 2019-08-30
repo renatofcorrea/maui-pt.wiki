@@ -1,6 +1,7 @@
 ## 1 - Instalação
 Para instalar o MAUI-PT, clique no botão verde "Clone or Download" na página inicial e em "Download ZIP". Extraia o arquivo no diretório de sua escolha.<br/>
-Usuários do Eclipse: Para gerar um .jar com o Maven, clique com o botão direito no projeto, Run As → Maven Install. Certifique-se que possui o JDK instalado e selecionado pelo Eclipse em Window → Preferences → Installed JREs.
+### 1.1 No Eclipse (Maven)
+Para gerar um .jar com o Maven, clique com o botão direito no projeto, Run As → Maven Install. Certifique-se que possui o JDK instalado e selecionado pelo Eclipse em Window → Preferences → Installed JREs.
 
 ## 2 - Execução
 O MAUI-PT é executado por linhas de comando. A pasta ".../maui-pt/data" contém arquivos .bat de exemplo para a execução do programa.
