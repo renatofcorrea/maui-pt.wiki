@@ -1,5 +1,6 @@
 ## 1. Arquivos de Exemplo
 O MAUI-PT pode ser executado por linhas de comando (como o cmd do Windows). A pasta ".../maui-pt/data" contém arquivos .bat de exemplo para a execução do programa:<br/><br/>
+![2](https://user-images.githubusercontent.com/44070986/64254011-e02e8d00-cef4-11e9-96de-521837a00aee.png)
 
 ## 2. Utilização sem argumentos (execução de exemplo)
 **AVISO:** Todos os caminhos são relativos à localização do arquivo .bat, que deve ser mantido na pasta "data" juntamente com os diretórios de dados. <br/> <br/>
