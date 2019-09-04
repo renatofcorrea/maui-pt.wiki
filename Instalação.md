@@ -1,5 +1,5 @@
 # Baixar
-Para instalar o MAUI-PT, abra a [página inicial do projeto](https://github.com/renatofcorrea/maui-pt) e clique no botão verde "Clone or Download" e em "Download ZIP".<br/><br/>
+Para instalar o MAUI-PT, abra a [página inicial do projeto](https://github.com/renatofcorrea/maui-pt) e clique no botão verde "Clone or Download" e em "Download ZIP", como demonstrado na imagem abaixo.<br/><br/>
 ![1](https://user-images.githubusercontent.com/44070986/64252518-91332880-cef1-11e9-92d2-db047560615f.png) <br/><br/>
 # Descompactar
 Em seguida, extraia o conteúdo do arquivo .zip numa pasta de sua escolha.<br/><br/>
