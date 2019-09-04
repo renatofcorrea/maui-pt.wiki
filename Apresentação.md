@@ -5,3 +5,7 @@ O vocabulário controlado permite um ganho significativo de performance, porém 
 
 ### MAUI-PT
 O MAUI-PT é uma modificação da biblioteca original para oferecer suporte ao processamento de textos escritos em Português do Brasil.
+
+Para utilizar o MAUI, comece fazendo a [Instalação](https://github.com/renatofcorrea/maui-pt/wiki/Instalação).
+
+Depois, para aprender a utilizá-lo, acesse o [Tutorial](https://github.com/renatofcorrea/maui-pt/wiki/Tutorial).
