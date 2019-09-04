@@ -1,6 +1,6 @@
 ## 1. Arquivos de Exemplo
-O MAUI-PT pode ser executado por linhas de comando (como o cmd do Windows). A pasta ".../maui-pt/data" contém os arquivos que serão utilizados neste tutorial:<br/><br/>
-![2](https://user-images.githubusercontent.com/44070986/64254011-e02e8d00-cef4-11e9-96de-521837a00aee.png) <br/><br/>
+O MAUI-PT pode ser executado por linhas de comando (como o cmd do Windows).
+Localize a pasta "../maui-pt/data" que contém os arquivos que serão utilizados neste tutorial:<br/><br/>
 ![3](https://user-images.githubusercontent.com/44070986/64254134-2257ce80-cef5-11e9-948a-9b64a6789b74.png)
 
 
