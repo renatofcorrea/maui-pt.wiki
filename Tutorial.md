@@ -19,7 +19,7 @@ De forma alternativa, cada passo também pode ser executado de forma manual e es
 ### 3.1 - Comando train
 O arquivo em lote "train.bat" executa o comando "train", que cria um modelo de indexação automática buscando palavras-chave nos documentos e comparando com palavras-chave escolhidas previamente nos arquivos .key. Também pode ser adicionado um vocabulário controlado para aumentar a performance. <br/><br/>
 O arquivo contém o seguinte comando: <br/><br/>
-`java -Dfile.encoding=UTF-8 -jar ..\target\maui.jar train -l docs\train30 -m models\testmodel -v vocabulary\TBCI-SKOS_pt.rdf.gz -f skos -o 2 -i pt` <br/><br/>
+`java -Dfile.encoding=UTF-8 -jar ..\target\maui-pt.jar train -l docs\corpusci\full_texts\train30 -m models\testmodel -v vocabulary\TBCI-SKOS_pt.rdf -f skos -o 2 -i pt` <br/><br/>
 Este comando executa o programa no modo de treino com os seguintes argumentos: <br/><br/>
 `-l` - Indica o caminho do diretório de documentos a serem utilizados no treino do modelo. <br/><br/>
 `-m` - Define o caminho e o nome do arquivo onde será armazenado o modelo. <br/><br/>
@@ -31,9 +31,9 @@ Este comando executa o programa no modo de treino com os seguintes argumentos: <
 ### 3.2 - Comando test
 O arquivo em lote "test.bat" executa o comando "test", que executa o extrator de tópicos em um diretório contendo arquivos .txt e .key, extraindo as palavras-chave e as comparando com as manualmente escolhidas, medindo sua precisão, revocação, medida F e média do número de palavras-chave encontradas. <br/><br/>
 O arquivo contém o seguinte comando: <br/><br/>
-`java -Dfile.encoding=UTF-8 -jar ..\target\maui.jar test -l docs\test60 -m models\testmodel -v  vocabulary\TBCI-SKOS_pt.rdf.gz -f skos -i pt` <br/><br/>
+`java -Dfile.encoding=UTF-8 -jar ..\target\maui-pt.jar test -l docs\corpusci\full_texts\test30 -m models\testmodel -v  vocabulary\TBCI-SKOS_pt.rdf.gz -f skos -i pt` <br/><br/>
 
 ### 3.3 - Comando run
 O arquivo em lote "run.bat", contém o comando "run", que executa o programa em um arquivo de texto e extrai suas palavras-chave, mostrando a probabilidade de acerto. É importante lembrar que não deve ser executado no diretório de treinamento do modelo, pois o mesmo foi usado como base.: <br/><br/>
 O arquivo contém o seguinte comando: <br/><br/>
-`java -Dfile.encoding=UTF-8 -jar ..\target\maui.jar run -l docs\test_custom\PLN.txt -m models\testmodel -v vocabulary\TBCI-SKOS_pt.rdf.gz -f skos -i pt` <br/><br/>
+`java -Dfile.encoding=UTF-8 -jar ..\target\maui-pt.jar run -l docs\corpusci\full_texts\test30\Artigo31.txt -m models\testmodel -v vocabulary\TBCI-SKOS_pt.rdf.gz -f skos -i pt` <br/><br/>
