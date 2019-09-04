@@ -1,4 +1,4 @@
-Para utilização do MAUI-PT siga os passos de [instalação](https://github.com/renatofcorrea/maui-pt/wiki/Instalação) e [utilização](https://github.com/renatofcorrea/maui-pt/wiki/Utilização).<br/><br/>
+Para utilização do MAUI-PT siga os passos de [instalação](https://github.com/renatofcorrea/maui-pt/wiki/Instalação) e [utilização](https://github.com/renatofcorrea/maui-pt/wiki/Tutorial).<br/><br/>
 Se você for programador na linguagem JAVA e necessitar modificar o código fonte ou reconstruir o arquivo .jar, seguem os passos para realizar a construção por meio do Eclipse usando o Maven:<br/>
 * Instale o Eclipse e o plugin [M2Eclipse](https://www.eclipse.org/m2e/).
 * Na [página inicial do projeto](https://github.com/renatofcorrea/maui-pt), clique no botão verde "Clone or Download" e copie o endereço URI.
