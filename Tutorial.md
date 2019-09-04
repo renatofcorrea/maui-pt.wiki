@@ -1,7 +1,6 @@
-## 2 - Execução
-O MAUI-PT é executado por linhas de comando. A pasta ".../maui-pt/data" contém arquivos .bat de exemplo para a execução do programa.
+O MAUI-PT pode ser executado por linhas de comando (como o cmd do Windows). A pasta ".../maui-pt/data" contém arquivos .bat de exemplo para a execução do programa.
 
-### 2.1 - Executando sem argumentos (execução de exemplo)
+## Executando sem argumentos (execução de exemplo)
 **AVISO:** Todos os caminhos são relativos à localização do arquivo .bat, que deve ser mantido na pasta "data" juntamente com os diretórios de dados. <br/> <br/>
 O arquivo "run_no_args.bat" contém o seguinte comando: <br/> <br/>
 `java -Dfile.encoding=UTF-8 -jar ..\target\maui.jar`<br/> <br/>
