@@ -1,7 +1,10 @@
 # Download
 Para instalar o MAUI-PT, clique no botão verde "Clone or Download" na página inicial e em "Download ZIP". Em seguida, extraia o conteúdo do arquivo .zip numa pasta de sua escolha.<br/><br/>
 ![1](https://user-images.githubusercontent.com/44070986/64252518-91332880-cef1-11e9-92d2-db047560615f.png) <br/><br/>
+Para instruções de uso, acesse o [Tutorial](https://github.com/renatofcorrea/maui-pt/wiki/Tutorial).
 ## Construção do .jar no Eclipse (Maven)
+* Na página inicial, clique no botão verde "Clone or Download" e copie o endereço URI.
+* Importe o projeto do git para o eclipse (File -> Import -> Projects from Git -> Clone URI).
 * Instale o [M2Eclipse](https://www.eclipse.org/m2e/).
-* Certifique-se que possui o JDK instalado e selecionado pelo Eclipse em Window → Preferences → Installed JREs.
-* Clique com o botão direito no projeto, Run As → Maven Install.
+* Clique com o botão direito no projeto, Run As → Maven Install. <BR/>
+OBS: Certifique-se que possui o JDK instalado e selecionado pelo Eclipse em Window → Preferences → Installed JREs.
