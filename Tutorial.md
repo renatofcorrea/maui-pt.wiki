@@ -5,10 +5,10 @@ Localize a pasta "../maui-pt-master/data" que contém os arquivos que serão uti
 
 ## 2. Utilização sem argumentos (execução de exemplo)
 **AVISO:** Não mover os arquivos .bat, pois os caminhos estão relativos à sua localização. <br/><br/>
-O arquivo "run_no_args.bat" contém o seguinte comando: <br/> <br/>
-`java -Dfile.encoding=UTF-8 -jar ..\target\maui.jar`<br/> <br/>
-Ele executa o programa sem argumentos, que por padrão mostra uma tela com opções de exemplo: <br/> <br/>
-![4](https://user-images.githubusercontent.com/44070986/64254440-c93c6a80-cef5-11e9-87f4-09a5f4604e68.png) <br/><br/>
+O arquivo "run_no_args.bat" contém o seguinte comando: <br/><br/>
+`java -Dfile.encoding=UTF-8 -jar ..\target\maui.jar`<br/><br/>
+Ele executa o programa sem argumentos, que por padrão mostra uma tela com opções de exemplo: <br/><br/>
+![6](https://user-images.githubusercontent.com/44070986/64262901-31df1380-cf05-11e9-844c-06787b68bcb4.png) <br/><br/>
 1 - Treina um novo modelo de indexação automática. <br/>
 2 - Testa o extrator de tópicos em um diretório de arquivos e informa sua eficiência. <br/>
 3 - Executa o extrator em um arquivo de texto. <br/>
