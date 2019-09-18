@@ -8,4 +8,4 @@ O MAUI-PT é uma modificação da biblioteca original para oferecer suporte ao p
 
 Para utilizar o MAUI, comece fazendo a [instalação](https://github.com/renatofcorrea/maui-pt/wiki/Instalação).
 
-Depois, para aprender a utilizá-lo, acesse o [Tutorial](https://github.com/renatofcorrea/maui-pt/wiki/Tutorial).
+Em seguida, para aprender a utilizá-lo, acesse o [Tutorial](https://github.com/renatofcorrea/maui-pt/wiki/Tutorial).
