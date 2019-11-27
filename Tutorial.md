@@ -22,7 +22,7 @@ De forma alternativa, cada passo de treinamento, teste e execução também pode
 ### 3.1 - Comando train
 O arquivo em lote "train.bat" executa o comando treinamento (do inglês "train"), que cria um modelo de indexação automática extraindo termos dos documentos e comparando com palavras-chave escolhidas previamente nos arquivos .key. Também pode ser adicionado um vocabulário controlado para aumentar a performance. <br/><br/>
 O arquivo contém o seguinte comando: <br/><br/>
-`java -Dfile.encoding=UTF-8 -jar ..\target\maui-pt.jar train -l docs\corpusci\fulltexts\train30 -m models\testmodel -v vocabulary\TBCI-SKOS_pt.rdf -f skos -o 2 -i pt` <br/><br/>
+`java -Dfile.encoding=UTF-8 -jar ..\target\maui-pt.jar train -l docs\corpusci\fulltexts\train30 -m models\testmodel -v vocabulary\TBCI-SKOS_pt.rdf.gz -f skos -o 2 -i pt` <br/><br/>
 Este comando executa o programa no modo de treino com os seguintes argumentos: <br/><br/>
 `-l` - Indica o caminho do diretório de documentos a serem utilizados no treino do modelo. <br/><br/>
 `-m` - Define o caminho e o nome do arquivo onde será armazenado o modelo. <br/><br/>
