@@ -2,7 +2,7 @@ Após a [instalação](https://github.com/renatofcorrea/maui-pt/wiki/Instalaçã
 
 ## 1. Arquivos de Exemplo
 O MAUI-PT disponibiliza arquivos em lote contendo linhas de comando que demonstram os principais usos do software.
-Os arquivos .bat não devem ser movidos, pois os caminhos dos diretórios e arquivos estão relativos à sua localização. <br/><br/>
+Os arquivos .bat não devem ser movidos, pois os caminhos dos diretórios e arquivos são relativos à sua localização. <br/><br/>
 Localize e abra a pasta "/maui-pt-master/data" que contém os arquivos que serão utilizados neste tutorial:<br/><br/>
 ![5](https://user-images.githubusercontent.com/44070986/64259318-3c96aa00-ceff-11e9-9c71-e368a4c92d7c.png)
 
